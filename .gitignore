@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+*.pyc
+.DS_Store
+
+# Large/generated local files if needed
+data/*.parquet
+outputs/*.tmp
